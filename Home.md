@@ -26,7 +26,7 @@ Esta wiki contiene guías paso a paso, configuraciones verificadas y soluciones 
 ## 📋 Índice general
 
 ### 🛜 Wi-Fi y Bluetooth
-- [[Broadcom Wi-Fi y Bluetooth en macOS Sequoia](https://claude.ai/chat/Broadcom-WiFi-Bluetooth-Sequoia)](Broadcom-WiFi-Bluetooth-Sequoia)
+- [[Broadcom Wi-Fi y Bluetooth en macOS Sequoia](https://github.com/ReinierTutoriales/Hackintosh/wiki/Broadcom-WiFi-Bluetooth-Sequoia)](https://github.com/ReinierTutoriales/Hackintosh/wiki/Broadcom-WiFi-Bluetooth-Sequoia)
 
 ### 🔧 Configuración OpenCore
 - *Próximamente*
