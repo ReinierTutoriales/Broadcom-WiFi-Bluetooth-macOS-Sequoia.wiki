@@ -1,8 +1,10 @@
 <div align="center">
-
 <img src="https://raw.githubusercontent.com/ReinierTutoriales/ReinierTutoriales/main/imagenes/Logo%20RT.png" alt="ReinierTutoriales" width="100"/>
+</div>
 
 # Wiki — Hackintosh con OpenCore
+
+<div align="center">
 
 **Documentación técnica en español para instalar y mantener macOS en hardware no nativo.**
 
@@ -26,15 +28,19 @@ Esta wiki contiene guías paso a paso, configuraciones verificadas y soluciones 
 ## 📋 Índice general
 
 ### 🛜 Wi-Fi y Bluetooth
-- [[Broadcom Wi-Fi y Bluetooth en macOS Sequoia](https://github.com/ReinierTutoriales/Hackintosh/wiki/Broadcom-WiFi-Bluetooth-Sequoia)](https://github.com/ReinierTutoriales/Hackintosh/wiki/Broadcom-WiFi-Bluetooth-Sequoia)
+
+- [Broadcom Wi-Fi y Bluetooth en macOS Sequoia](https://github.com/ReinierTutoriales/Broadcom-WiFi-Bluetooth-macOS-Sequoia/wiki/Broadcom-WiFi-Bluetooth-Sequoia)
 
 ### 🔧 Configuración OpenCore
+
 - *Próximamente*
 
 ### 🍎 macOS — Fixes y soluciones
+
 - *Próximamente*
 
 ### 🩺 Troubleshooting
+
 - *Próximamente*
 
 ---
@@ -44,7 +50,7 @@ Esta wiki contiene guías paso a paso, configuraciones verificadas y soluciones 
 - Estas guías asumen que ya tienes una EFI base funcional con OpenCore
 - Verifica siempre tu versión de OpenCore antes de aplicar cambios
 - Haz **backup de tu EFI** antes de cualquier modificación
-- Ante dudas, consulta en el [[foro](https://www.reiniertutoriales.com/)](https://www.reiniertutoriales.com/) o en [[Discord](https://discord.gg/Z63x4k4Kmj)](https://discord.gg/Z63x4k4Kmj)
+- Ante dudas, consulta en el [foro](https://www.reiniertutoriales.com/) o en [Discord](https://discord.gg/Z63x4k4Kmj)
 
 ---
 
