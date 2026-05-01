@@ -1,31 +1,27 @@
-## 🍎 Hackintosh Wiki
+## 🍎 Wiki — Hackintosh
 
-**[[🏠 Inicio](https://claude.ai/chat/Home)](Home)**
+**[🏠 Inicio](https://github.com/ReinierTutoriales/Broadcom-WiFi-Bluetooth-macOS-Sequoia/wiki)**
 
 ---
 
 ### 🛜 Wi-Fi y Bluetooth
-- [[Broadcom en Sequoia](https://claude.ai/chat/Broadcom-WiFi-Bluetooth-Sequoia)](Broadcom-WiFi-Bluetooth-Sequoia)
+
+- [Broadcom en macOS Sequoia](https://github.com/ReinierTutoriales/Broadcom-WiFi-Bluetooth-macOS-Sequoia/wiki/Broadcom-WiFi-Bluetooth-Sequoia)
 
 ---
 
-### 🔧 OpenCore
+### 🔧 Configuración OpenCore
+
 - *Próximamente*
 
----
+### 🍎 macOS — Fixes y soluciones
 
-### 🍎 macOS
 - *Próximamente*
-
----
 
 ### 🩺 Troubleshooting
+
 - *Próximamente*
 
 ---
 
-### 🌐 Comunidad
-- [[reiniertutoriales.com](https://www.reiniertutoriales.com/)](https://www.reiniertutoriales.com/)
-- [[YouTube](https://youtube.com/c/ReinierTutoriales)](https://youtube.com/c/ReinierTutoriales)
-- [[Telegram](https://t.me/ReinierTutoriales)](https://t.me/ReinierTutoriales)
-- [[Discord](https://discord.gg/Z63x4k4Kmj)](https://discord.gg/Z63x4k4Kmj)
+<sub>© 2026 ReinierTutoriales</sub>
